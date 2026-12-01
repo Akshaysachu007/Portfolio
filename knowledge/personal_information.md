@@ -165,7 +165,7 @@ Developed a court ledger application using blockchain technology, focusing on ma
 
 ## 6. Personal and Academic Projects
 
-### 6.1 JanSeva AI
+### 6.1 Janseva AI – Citizen Complaint Intelligence Platform
 
 **Project Type:** AI-Powered Civic Technology Platform
 
@@ -203,7 +203,7 @@ The system uses OCR and AI-based information extraction to convert complaint doc
 
 **GitHub:** https://github.com/Akshaysachu007/janseva_mla_portal
 
-### 6.2 Doctor AI
+### 6.2 Doctor AI – Retrieval-Augmented Document Intelligence
 
 **Project Type:** AI-Powered Document Question Answering System
 
@@ -240,7 +240,7 @@ The application implements a Retrieval-Augmented Generation (RAG) pipeline that 
 
 **GitHub:** https://github.com/Akshaysachu007/Doctor_Ai
 
-### 6.3 AI Interview Platform
+### 6.3 AI-Powered Smart Interview Platform
 
 **Project Type:** AI-Based Interview Application
 
